@@ -2,9 +2,10 @@
 
 
 
-Project Overview:
+**Project Overview:**
 
 This project analyzes customer data to identify patterns and factors contributing to customer churn. The goal is to help businesses improve customer retention using data-driven insights and visualization.
+
 
 
 
@@ -20,11 +21,13 @@ Create an interactive dashboard for visualization
 
 
 
+
 **Tools \& Technologies:**
 
 Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
 
 Power BI (for dashboard \& visualization)
+
 
 
 
